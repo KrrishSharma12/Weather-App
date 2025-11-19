@@ -1,0 +1,187 @@
+* {
+    padding: 0;
+    margin: 0;
+
+}
+
+body {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    background-color: #534B62;
+
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+    margin: 0 auto;
+}
+
+.input {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+    color: white;
+}
+
+.input input {
+    padding: 10px;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    width: 200px;
+}
+
+.input button {
+    background-color: #0099ff;
+    padding: 10px;
+    margin-left: 10px;
+    color: #fff;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+.weather-box {
+    position: relative;
+    left: 150px;
+     text-align: center;
+    height: 300px;
+    margin-top: 50px;
+    width: 250px;
+    padding: 20px;
+   border-radius: 5px;
+   color: white;
+    background-color: #A499B3;
+    box-shadow: 0px 10px 15px rgb(0,0,0,2);
+}
+
+.icon img {
+    width: 100px;
+    height: 100px;
+}
+
+.weather {
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.temperature {
+    margin-bottom: 10px;
+    font-size: 30px;
+}
+
+.description {
+    font-size: 12px;
+}
+.loading{
+    position: absolute;
+    bottom: 220px;
+left: 260px;
+    
+}
+.loading img{
+ width: 50px;
+
+
+}
+/* ----------------- RESPONSIVE STYLES ----------------- */
+@media (max-width: 768px) {
+    /* Center weather box and adjust width for tablets */
+    .weather-box {
+        left: 50%;
+        transform: translateX(-50%);
+        width: 70%;
+        height: auto;
+        padding: 15px;
+    }
+
+    .input {
+        flex-wrap: wrap;
+    }
+
+    .input input {
+        width: 60%;
+        margin-bottom: 10px;
+    }
+
+    .input button {
+        width: 35%;
+        margin-left: 0;
+    }
+
+    .icon img {
+        width: 80px;
+        height: 80px;
+    }
+
+    .weather {
+        font-size: 22px;
+    }
+
+    .temperature {
+        font-size: 28px;
+    }
+
+    .description {
+        font-size: 12px;
+    }
+
+    .loading {
+        bottom: 180px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .loading img {
+        width: 40px;
+    }
+}
+
+@media (max-width: 480px) {
+    /* For phones */
+    .weather-box {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .input input {
+        width: 70%;
+        font-size: 14px;
+    }
+
+    .input button {
+        width: 25%;
+        font-size: 14px;
+    }
+
+    .icon img {
+        width: 70px;
+        height: 70px;
+    }
+
+    .weather {
+        font-size: 20px;
+    }
+
+    .temperature {
+        font-size: 26px;
+    }
+
+    .description {
+        font-size: 10px;
+    }
+
+    .loading {
+        bottom: 150px;
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .loading img {
+        width: 30px;
+    }
+}
